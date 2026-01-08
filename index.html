@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>l3omda yt</title>
+<style>
+body{
+  background:#0f0f0f;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+  padding:15px;
+}
+button{
+  width:90%;
+  padding:15px;
+  margin:8px;
+  font-size:17px;
+  border:none;
+  border-radius:10px;
+}
+input{
+  width:85%;
+  padding:12px;
+  font-size:16px;
+  border-radius:8px;
+  border:none;
+  margin:5px;
+}
+.box{
+  border:1px solid #444;
+  padding:15px;
+  border-radius:12px;
+  margin-top:10px;
+}
+.hidden{display:none;}
+.chat-box{
+  background:#111;
+  height:200px;
+  overflow:auto;
+  border-radius:10px;
+  padding:10px;
+  margin-bottom:10px;
+  text-align:left;
+}
+.msg{
+  background:#222;
+  padding:6px 10px;
+  border-radius:8px;
+  margin:4px 0;
+}
+.flags span{font-size:26px;margin:3px;}
+</style>
+</head>
+<body>
+
+<h1>l3omda yt</h1>
+<p>صلي على النبي ﷺ</p>
+
+<div id="home">
+  <button onclick="show('test1')">l3omda test</button>
+  <button onclick="show('imgAsk')">l3omda صورة</button>
+  <button onclick="show('pass')">كلمة سر l3omda</button>
+  <p>كلمة السر موجودة في بايو القناة</p>
+  <button onclick="openLink('https://www.youtube.com/@imad22312')">اشتراك</button>
+  <button onclick="show('ids')">Id العابي كلها</button>
+  <button onclick="show('info')">معلومات عن l3omda</button>
+  <button onclick="openLink('https://youtube.com/@sami_x_999?si=oNtX9iaTmOf7ak1B')">قناة صديقي</button>
+  <button onclick="show('stories')">قصص l3omda</button>
+  <button onclick="openLink('https://instagram.com')">حسابي insta</button>
+  <button onclick="show('login')">تسجيل الدخول</button>
+  <button onclick="show('register')">إنشاء حساب</button>
+  <button onclick="show('chat')">الشات</button>
+</div>
+
+<!-- الأسئلة -->
+<div id="test1" class="hidden box">
+<p>ماهو رأيك لو ان الصحراوي مش هو اسطورة العالم ؟</p>
+<button onclick="fail()">طبيعي</button>
+<button onclick="fail()">الغير الاشتراك</button>
+<button onclick="show('test2')">لايمكن من المستحيل</button>
+</div>
+
+<div id="test2" class="hidden box">
+<p>✔ صحيح لايمكن من سابع المستحيلات</p>
+<button onclick="show('test3')">التالي</button>
+</div>
+
+<div id="test3" class="hidden box">
+<p>هل l3omda هو عمدة؟</p>
+<button onclick="fail()">المنزل</button>
+<button onclick="fail()">عمدة نفسه</button>
+<button onclick="show('done')">عمدة اليوتيوب</button>
+</div>
+
+<div id="done" class="hidden box">
+<p>شكرا الاشتراك ❤️</p>
+<button onclick="home()">الرئيسية</button>
+</div>
+
+<!-- l3omda صورة -->
+<div id="imgAsk" class="hidden box">
+<p>هل تريد الاستمرار؟</p>
+<button onclick="show('imgShow')">نعم</button>
+<button onclick="home()">لا</button>
+</div>
+
+<div id="imgShow" class="hidden box" style="background:white;color:black;">
+<p>وصلوني 70 متابع</p>
+<div class="flags">
+<span>🇩🇿</span><span>🇲🇦</span><span>🇹🇳</span><span>🇪🇬</span>
+<span>🇸🇦</span><span>🇵🇸</span><span>🇮🇶</span><span>🇯🇴</span>
+❤️
+</div>
+<button onclick="home()">رجوع</button>
+</div>
+
+<!-- كلمة السر -->
+<div id="pass" class="hidden box">
+<input type="password" id="pwd" placeholder="اكتب كلمة السر">
+<button onclick="checkPwd()">دخول</button>
+</div>
+
+<div id="secret" class="hidden box">
+<p>
+في أحد الأيام ولما صعدت المتوسط رأيت فتاة جميلة جدًا اسمها سندس  
+كانت تدرس معنا لكنني الحمار لم أقل لها أنني أحبها  
+وإن شاء الله يوم الثلاثاء سوف انتقل لمتوسطة جديدة  
+ويوم الأحد أقول لها أحبك كثيرًا  
+لأن الاثنين حفلة يناير
+</p>
+<button onclick="home()">الرئيسية</button>
+</div>
+
+<!-- IDs -->
+<div id="ids" class="hidden box">
+<h3>Free Fire</h3>
+<p>ID: 2213586013</p>
+<p>آيدي الرابطة: 3090121809</p>
+<button onclick="home()">رجوع</button>
+</div>
+
+<!-- معلومات -->
+<div id="info" class="hidden box">
+<p>الاسم: عماد</p>
+<p>البلد: الجزائر</p>
+<p>الولاية: 19</p>
+<p>عنوان البيت: 🙂🤣🤣 أمزح</p>
+<p>الصديق المفضل: سامي (bro)</p>
+<p>الصديقة: 🔒 كلمة سر l3omda</p>
+<button onclick="home()">رجوع</button>
+</div>
+
+<!-- قصص -->
+<div id="stories" class="hidden box">
+<p>❌ هذا الخيار تحت الصيانة</p>
+<button onclick="home()">رجوع</button>
+</div>
+
+<!-- تسجيل الدخول -->
+<div id="login" class="hidden box">
+<input placeholder="اسم المستخدم">
+<input type="password" placeholder="كلمة السر">
+<button onclick="home()">دخول</button>
+</div>
+
+<!-- إنشاء حساب -->
+<div id="register" class="hidden box">
+<input placeholder="اسم المستخدم">
+<input type="password" placeholder="كلمة السر">
+<button onclick="home()">إنشاء</button>
+</div>
+
+<!-- شات محلي -->
+<div id="chat" class="hidden box">
+<div class="chat-box" id="chatBox"></div>
+<input id="chatInput" placeholder="اكتب رسالة">
+<button onclick="sendMsg()">إرسال</button>
+<button onclick="home()">رجوع</button>
+</div>
+
+<script>
+function show(id){
+  document.querySelectorAll('.box').forEach(e=>e.classList.add('hidden'));
+  document.getElementById(id).classList.remove('hidden');
+}
+function home(){
+  document.querySelectorAll('.box').forEach(e=>e.classList.add('hidden'));
+}
+function fail(){
+  alert("❌ خطأ، نرجع من الأول");
+  home();
+}
+function checkPwd(){
+  if(document.getElementById('pwd').value==="l3omda19dz"){
+    show('secret');
+  }else{
+    alert("كلمة السر خاطئة");
+  }
+}
+function openLink(url){
+  window.open(url,'_blank');
+}
+function sendMsg(){
+  let box=document.getElementById("chatBox");
+  let input=document.getElementById("chatInput");
+  if(input.value.trim()!=""){
+    box.innerHTML+=`<div class="msg">${input.value}</div>`;
+    input.value="";
+    box.scrollTop=box.scrollHeight;
+  }
+}
+</script>
+
+</body>
+</html>
